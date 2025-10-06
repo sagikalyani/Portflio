@@ -1,0 +1,505 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background + Body */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #fff;
+  background: linear-gradient(180deg, #1a0033, #3d0070, #5a00a0);
+  min-height: 100vh;
+}
+
+/* Navbar */
+header {
+  position: fixed;
+  width: 100%;
+  background: rgba(20, 0, 40, 0.9);
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.navbar a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 1000;   /* Make thicker (same as section headings) */
+  font-size: 1rem;    /* Consistent size */
+  letter-spacing: 0.5px;
+
+}
+
+.navbar a:hover {
+  color: #a970ff;
+}
+
+/* Hero */
+.hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 80px;
+}
+/* Tagline (Aspiring Software Developer) */
+.hero .tagline {
+  font-size: 3rem;     /* Bigger */
+  font-weight: 700;      /* Bold/Thick */
+  color: #fff;           /* White for strong visibility */
+  margin-top: 10px;
+}
+.hello{
+  font-size:1.5rem;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+/* Generic Section */
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+section h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 3rem;
+  color: #fff;
+  font-weight: 700;   /* Same thickness as navbar links */
+  letter-spacing: 0.5px;
+}
+
+/* Education Section */
+.education {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.edu-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 40px;
+  color: #cfcfcf;
+}
+
+.edu-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.edu-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 25px;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.edu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+}
+
+.edu-icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #a970ff;
+}
+
+.edu-card h3 {
+  font-size: 1.3rem;
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.edu-card h4 {
+  font-size: 1rem;
+  color: #a970ff;
+  margin-bottom: 5px;
+}
+
+.edu-duration {
+  display: block;
+  font-size: 0.9rem;
+  color: #bbb;
+  margin-bottom: 15px;
+}
+
+.edu-card p {
+  font-size: 0.95rem;
+  color: #ddd;
+}
+
+/* Skills */
+/* Skills Section */
+.skills {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.skills-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 40px;
+  color: #cfcfcf;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+}
+
+.skills-card {
+  background: rgba(39, 25, 60, 0.8);
+  border-radius: 30px;
+  padding: 35px;
+  width: 450px;
+  box-shadow:0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+ 
+}
+
+.skills-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+}
+
+.skills-card h3 {
+  font-size: 1.4rem;
+  color: #a970ff;
+  margin-bottom: 15px;
+  text-align: center;
+}
+/* Skill list as grid */
+.skills-card ul {
+  list-style: none;
+  padding-left: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 items per row */
+  gap: 10px; /* space between skills */
+}
+
+/* Skill items styling */
+.skills-card ul li {
+  background: rgba(141, 75, 136, 0.108);
+  padding: 10px 15px;
+  border-radius: 8px;
+  color:white;
+  text-align: center;
+  transition: background 0.3s ease, transform 0.3s ease, font-weight 0.3s ease;
+  cursor: pointer;
+}
+
+.skills-card ul li:hover {
+  background: rgba(169, 112, 255, 0.3);
+  font-weight: 600;
+  transform: scale(1.05);
+}
+/* Skills grid inside card */
+.skills-card .skills-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 items per row */
+  gap: 20px;
+  justify-items: center;
+}
+
+/* Individual skill item */
+.skills-card .skills-grid li {
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+/* Skill image */
+.skills-card .skills-grid li img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  filter: brightness(1) invert(0); /* normal color */
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Skill name */
+.skills-card .skills-grid li span {
+  color: white;
+  display: block;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+/* Click highlight effect */
+.skills-card .skills-grid li.active img {
+  transform: scale(1.2);
+  filter: brightness(1.2) saturate(1.5);
+}
+
+
+
+
+
+.projects {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.projects h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.projects-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 40px;
+  color: #cfcfcf;
+}
+
+/* Projects grid container */
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Project card */
+.project-card {
+  background: rgba(169, 112, 255, 0.8); /* violet background */
+  border-radius: 15px;
+  padding: 25px;
+  width: 300px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+}
+
+/* Project image */
+.project-card img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 15px;
+  object-fit: contain;
+}
+
+/* Project title */
+.project-card h3 {
+  color: #fff;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+/* Project description */
+.project-card p {
+  color: #f1f1f1;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+/* Project link button */
+.project-link {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #fff;
+  color: #a970ff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.project-link:hover {
+  background: #a970ff;
+  color: #fff;
+}
+
+
+/* Certifications */
+/* Certificates Section */
+.certificates {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.certificates-subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  color: #cfcfcf;
+}
+
+.certificates-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.certificate-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 25px;
+  width: 250px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.certificate-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+}
+
+.certificate-card h3 {
+  font-size: 1.4rem;
+  color: white;
+  margin-bottom: 10px;
+}
+/* Credential Button */
+.credential-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc); /* Purple → Blue gradient */
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.credential-btn:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb); /* Reverse gradient on hover */
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+
+/*hobbies*/
+.hobbies {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hobbies h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.hobbies-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 40px;
+  color: #cfcfcf;
+}
+
+.internship-card {
+  background: rgba(169, 112, 255, 0.8); /* violet background */
+  border-radius: 15px;
+  padding: 25px;
+  width: 1000px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.internship-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+}
+.internship-card h3 {
+  color: #fff;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+
+/* Container for hobby cards */
+.hobbies-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Individual hobby card */
+.hobby-card {
+  background: rgba(169, 112, 255, 0.8); /* violet card */
+  border-radius: 15px;
+  padding: 25px;
+  width: 200px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hobby-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+}
+
+/* Hobby image */
+.hobby-card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+  object-fit: contain;
+}
+
+/* Hobby name */
+.hobby-card span {
+  color: white;
+  font-weight: 500;
+  display: block;
+  font-size: 1rem;
+}
+
+/* Click effect */
+.hobby-card.active {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+}
+
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(20, 0, 40, 0.9);
+  margin-top: 40px;
+}
